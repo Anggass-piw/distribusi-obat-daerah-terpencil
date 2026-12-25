@@ -1,0 +1,4 @@
+mode,capacity_boxes,max_trips,speed_kmh,fixed_cost_rp,cost_per_km_rp,max_days,cold_chain_capable
+Kapal Cepat,400,3,25,8000000,12000,2,1
+Pesawat Perintis,180,2,350,15000000,4000,1,1
+Kapal Perintis,900,2,15,4000000,2500,5,0

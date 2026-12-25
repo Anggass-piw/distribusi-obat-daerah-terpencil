@@ -1,0 +1,13 @@
+puskesmas,region,lat,lon,demand_boxes,cold_chain_required,urgent
+Puskesmas Banda Naira,Maluku,-4.53,129.9,140,1,1
+Puskesmas Tual,Maluku,-5.63,132.75,180,1,1
+Puskesmas Dobo,Maluku,-5.76,134.22,120,1,0
+Puskesmas Saumlaki,Maluku,-7.98,131.3,150,1,1
+Puskesmas Rote Ndao,NTT,-10.72,123.12,110,1,0
+Puskesmas Sabu Raijua,NTT,-10.5,121.84,85,1,0
+Puskesmas Lembata,NTT,-8.38,123.54,130,0,0
+Puskesmas Ende,NTT,-8.84,121.66,200,0,1
+Puskesmas Biak,Papua,-1.19,136.08,220,1,1
+Puskesmas Serui,Papua,-1.88,136.24,160,1,0
+Puskesmas Nabire,Papua,-3.36,135.5,240,0,1
+Puskesmas Wamena,Papua,-4.1,138.95,260,0,1
